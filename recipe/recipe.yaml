@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: eppy
-  version: 0.5.69
+  version: "0.6.3"
 
 package:
   name: ${{ name }}-core
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: b14c1e921c7bf7793a705afd538b567fc811a01357c740a2a82c294f4679efcd
+  sha256: 53a9d22c99ca8bd4927c3cc060d7fe87c400211eae609b2d4525df3b17623838
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
